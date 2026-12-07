@@ -28,7 +28,7 @@ Rixots Keen	0	1		1	1	2	2	ssd	Short Sword			5	5000	blac	blac						dmg-min		5	5	at
 Blood Crescent	0	1		1	1	7	7	scm	Scimitar			5	5000	lblu			invscmu				res-all		15	15	dmg%		60	80	Deep-Wounds		4	4	light		4	4	openwounds		33	33	swing2		15	15	lifesteal		15	15																	splash	358	100	1	0
 Krintizs Skewer	0	1		1	1	10	10	sbr	Saber			5	5000	cblu			inv9sbu				ignore-ac		1	1	str		10	10	dex		10	10	manasteal		7	7	dmg%		50	70	dmg-norm		5	10																					splash	358	100	1	0
 Gleamscythe	0	1		1	1	13	13	flc	Falchion			5	5000	lred			invflcu				light		3	3	mana		30	30	ac		20	20	swing2		20	20	dmg%		60	100	cold-min		3	6	cold-max		6	10	cold-len		50	50													splash	358	100	1	0
-Classic Azurewrath	0	0		1	1	13	13	crs	Crystal Sword			5	5000	lgry			invcrsu				deadly		50	50	mag%		10	10	dmg-cold	100	3	6	dmg%		100	100	dur		25	25	dmg-mag		5	10																					splash	358	100	1	0
+Classic Azurewrath	0	0		1								5	5000	lgry			invcrsu				deadly		50	50	mag%		10	10	dmg-cold	100	3	6	dmg%		100	100	dur		25	25	dmg-mag		5	10																					splash	358	100	1	0
 Griswolds Edge	0	1		1	1	17	17	bsd	Broad Sword			5	5000	cred			invbsdu				fire-min		20	25	fire-max		30	35	att		100	100	swing1		30	30	dmg%		80	120	str		12	12																					splash	358	100	1	0
 Hellplague	0	1		1	1	22	22	lsd	Long Sword			5	5000	dred			invlsdu				manasteal		5	5	lifesteal		5	5	pois-min		48	48	pois-max		96	96	pois-len		150	150	dmg%		70	80	dmg-fire		25	75	fireskill		2	2													splash	358	100	1	0
 Culwens Point	0	1		1	1	29	29	wsd	War Sword			5	5000	whit	whit						allskills		1	1	res-pois-len		50	50	balance2		20	20	swing2		20	20	att		60	120	dmg%		120	150																					splash	358	100	1	0
